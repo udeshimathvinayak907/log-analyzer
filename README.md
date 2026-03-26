@@ -16,8 +16,10 @@ This project analyzes authentication logs to detect suspicious login attempts an
 ## Detection Logic
 If an IP has more than 1 failed login attempt, it is flagged as suspicious.
 ## How to Run
-```/ chmod +x detect_bruteforce.sh 
-./detect_bruteforce.sh /```
+```bash
+chmod +x detect_bruteforce.sh 
+./detect_bruteforce.sh
+```
 ## Sample Output
 ```Suspicious IPs with multiple failed login attempts:
 2 192.168.1.10
